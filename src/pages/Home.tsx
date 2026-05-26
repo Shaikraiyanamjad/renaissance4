@@ -120,20 +120,6 @@ export default function Home() {
           style={{ y: heroY, opacity: heroOpacity }}
           className="relative z-10 container-luxury pt-40 md:pt-48 pb-24 min-h-screen flex flex-col"
         >
-          {/* Top meta */}
-          <div className="flex items-start justify-between mb-20 md:mb-28">
-            <RevealText
-              as="p"
-              className="text-[10px] uppercase tracking-[0.5em] text-white/60 max-w-[200px]"
-            >
-              Est. MMXII — A House of Singular Gatherings
-            </RevealText>
-            <div className="hidden md:flex flex-col items-end gap-1 text-[10px] uppercase tracking-[0.4em] text-white/50">
-              <span>New York </span>
-              
-            </div>
-          </div>
-
           {/* Main interactive list */}
           <div className="flex-1 w-full">
             <ul

@@ -4,7 +4,7 @@ import { useRouter, type Route } from "../lib/router";
 
 const NAV: { label: string; to: Route }[] = [
   { label: "Index", to: "/" },
-  { label: "Atelier", to: "/about" },
+  { label: "About", to: "/about" },
   { label: "Services", to: "/services" },
   { label: "Gallery", to: "/gallery" },
   { label: "Enquire", to: "/contact" },
